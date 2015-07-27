@@ -45,7 +45,7 @@ By default, the Bounce library uses a stable interval to process the debouncing.
 
 ## Lock-out interval
 
-By defining "#define BOUNCE_LOCK-OUT" in "Bounce.h" you can activate the alternative debouncing method. This method is a lot more responsive, but does not cancel noise.
+By defining "#define BOUNCE_LOCK_OUT" in "Bounce.h" you can activate the alternative debouncing method. This method is a lot more responsive, but does not cancel noise.
 
 ![](https://raw.github.com/thomasfredericks/Bounce-Arduino-Wiring/master/BouncySwitch_lockout.png)
 
