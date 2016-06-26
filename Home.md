@@ -46,7 +46,7 @@ Returns true if signal transitions from low to high.
 
 Depreciated. An alias for rose(). For compatibility with Bounce 1.0.
 
-## fallingEdge()
+## bool fallingEdge()
 
 Depreciated. An alias for fell(). For compatibility with Bounce 1.0.
 
