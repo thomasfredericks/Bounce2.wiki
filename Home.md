@@ -44,15 +44,15 @@ Returns true if signal transitions from low to high.
 
 ## bool risingEdge()
 
-Depreciated. An alias for rose(). For compatibility with Bounce 1.0.
+Deprecated. An alias for rose(). For compatibility with Bounce 1.0.
 
 ## bool fallingEdge()
 
-Depreciated. An alias for fell(). For compatibility with Bounce 1.0.
+Deprecated. An alias for fell(). For compatibility with Bounce 1.0.
 
 ## Bounce(uint8_t pin, unsigned long interval_millis )
 
-Depreciated. Creates an instance of the Bounce class, attaches pin and sets interval to interval_millis. For compatibility with Bounce 1.0.
+Deprecated. Creates an instance of the Bounce class, attaches pin and sets interval to interval_millis. For compatibility with Bounce 1.0.
 
 DEBOUNCE ALGORITHMS 
 ====================
